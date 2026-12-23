@@ -1,0 +1,30 @@
+{
+  "review_slots": 100,
+  "action_counts": {
+    "RECENT_EDIT": 63,
+    "STALE_VISIBLE": 23,
+    "LOW_REACH": 14
+  },
+  "planned_minutes": 845,
+  "budget_minutes_per_batch": 180,
+  "mean_fold_base": 0.54440506608,
+  "tree_p20": 0.61,
+  "rule_p20": 0.51,
+  "days_since_update": {
+    "[0.0, 90.0)": {
+      "n": 20655,
+      "down": 10576,
+      "rate": 0.5120309852335996
+    },
+    "[90.0, 180.0)": {
+      "n": 9171,
+      "down": 5604,
+      "rate": 0.6110565914295061
+    },
+    "[180.0, inf)": {
+      "n": 174,
+      "down": 82,
+      "rate": 0.47126436781609193
+    }
+  }
+}
