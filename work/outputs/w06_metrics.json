@@ -1,0 +1,202 @@
+[
+  {
+    "method":"Row shuffle",
+    "fold":0,
+    "overlap":31,
+    "base":0.5446666667,
+    "p20":0.65,
+    "ap":0.6670238864
+  },
+  {
+    "method":"Row shuffle",
+    "fold":1,
+    "overlap":32,
+    "base":0.539,
+    "p20":0.7,
+    "ap":0.6606914704
+  },
+  {
+    "method":"Row shuffle",
+    "fold":2,
+    "overlap":32,
+    "base":0.547,
+    "p20":0.75,
+    "ap":0.6668111612
+  },
+  {
+    "method":"Row shuffle",
+    "fold":3,
+    "overlap":31,
+    "base":0.5465,
+    "p20":0.5,
+    "ap":0.6676529979
+  },
+  {
+    "method":"Row shuffle",
+    "fold":4,
+    "overlap":31,
+    "base":0.5331666667,
+    "p20":0.8,
+    "ap":0.6689126437
+  },
+  {
+    "method":"Grouped",
+    "fold":0,
+    "overlap":0,
+    "base":0.4901541096,
+    "p20":0.7,
+    "ap":0.5426009835
+  },
+  {
+    "method":"Grouped",
+    "fold":1,
+    "overlap":0,
+    "base":0.6454370965,
+    "p20":0.55,
+    "ap":0.6559021332
+  },
+  {
+    "method":"Grouped",
+    "fold":2,
+    "overlap":0,
+    "base":0.3794541978,
+    "p20":0.5,
+    "ap":0.5053752953
+  },
+  {
+    "method":"Grouped",
+    "fold":3,
+    "overlap":0,
+    "base":0.6222415291,
+    "p20":0.65,
+    "ap":0.7297486994
+  },
+  {
+    "method":"Grouped",
+    "fold":4,
+    "overlap":0,
+    "base":0.5847383974,
+    "p20":0.65,
+    "ap":0.7005183515
+  },
+  {
+    "method":"Grouped rule",
+    "fold":0,
+    "overlap":0,
+    "base":0.4901541096,
+    "p20":0.45,
+    "ap":0.5018102786
+  },
+  {
+    "method":"Grouped rule",
+    "fold":1,
+    "overlap":0,
+    "base":0.6454370965,
+    "p20":0.55,
+    "ap":0.6149593931
+  },
+  {
+    "method":"Grouped rule",
+    "fold":2,
+    "overlap":0,
+    "base":0.3794541978,
+    "p20":0.25,
+    "ap":0.3813269361
+  },
+  {
+    "method":"Grouped rule",
+    "fold":3,
+    "overlap":0,
+    "base":0.6222415291,
+    "p20":0.6,
+    "ap":0.6630828512
+  },
+  {
+    "method":"Grouped rule",
+    "fold":4,
+    "overlap":0,
+    "base":0.5847383974,
+    "p20":0.7,
+    "ap":0.5859541252
+  },
+  {
+    "method":"Drop days visible",
+    "fold":0,
+    "overlap":0,
+    "base":0.4901541096,
+    "p20":0.7,
+    "ap":0.5413130336
+  },
+  {
+    "method":"Drop days visible",
+    "fold":1,
+    "overlap":0,
+    "base":0.6454370965,
+    "p20":0.7,
+    "ap":0.656693277
+  },
+  {
+    "method":"Drop days visible",
+    "fold":2,
+    "overlap":0,
+    "base":0.3794541978,
+    "p20":0.5,
+    "ap":0.5018742893
+  },
+  {
+    "method":"Drop days visible",
+    "fold":3,
+    "overlap":0,
+    "base":0.6222415291,
+    "p20":0.65,
+    "ap":0.7145119414
+  },
+  {
+    "method":"Drop days visible",
+    "fold":4,
+    "overlap":0,
+    "base":0.5847383974,
+    "p20":0.65,
+    "ap":0.6799835012
+  },
+  {
+    "method":"Age and recency only",
+    "fold":0,
+    "overlap":0,
+    "base":0.4901541096,
+    "p20":0.75,
+    "ap":0.5616777254
+  },
+  {
+    "method":"Age and recency only",
+    "fold":1,
+    "overlap":0,
+    "base":0.6454370965,
+    "p20":0.65,
+    "ap":0.6582324195
+  },
+  {
+    "method":"Age and recency only",
+    "fold":2,
+    "overlap":0,
+    "base":0.3794541978,
+    "p20":0.5,
+    "ap":0.4286902013
+  },
+  {
+    "method":"Age and recency only",
+    "fold":3,
+    "overlap":0,
+    "base":0.6222415291,
+    "p20":0.7,
+    "ap":0.7069486323
+  },
+  {
+    "method":"Age and recency only",
+    "fold":4,
+    "overlap":0,
+    "base":0.5847383974,
+    "p20":0.4,
+    "ap":0.6220371246
+  }
+]
