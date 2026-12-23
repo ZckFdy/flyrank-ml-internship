@@ -1,0 +1,7 @@
+{
+  "rows": 30000,
+  "eligible": 6575,
+  "base_rate": 0.5420666666666667,
+  "precision_at_10": 0.6,
+  "precision_at_20": 0.45
+}
