@@ -1,0 +1,47 @@
+{
+  "precision": {
+    "Tree": {
+      "Base": 0.5444,
+      "P@10": 0.62,
+      "P@20": 0.61,
+      "P@50": 0.608,
+      "AP": 0.6268,
+      "TieAvg@20": 0.6245
+    },
+    "Week 4": {
+      "Base": 0.5444,
+      "P@10": 0.48,
+      "P@20": 0.51,
+      "P@50": 0.484,
+      "AP": 0.5494,
+      "TieAvg@20": 0.51
+    }
+  },
+  "hits": [
+    {
+      "Grouped rule": 9,
+      "Grouped": 14
+    },
+    {
+      "Grouped rule": 11,
+      "Grouped": 11
+    },
+    {
+      "Grouped rule": 5,
+      "Grouped": 10
+    },
+    {
+      "Grouped rule": 12,
+      "Grouped": 13
+    },
+    {
+      "Grouped rule": 14,
+      "Grouped": 13
+    }
+  ],
+  "actions": {
+    "RECENT_EDIT": 63,
+    "STALE_VISIBLE": 23,
+    "LOW_REACH": 14
+  }
+}
